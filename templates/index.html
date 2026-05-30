@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f0f0;
+            text-align: center;
+            margin: 0;
+        }
+        h1 {
+            background: #333;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 40px;
+        }
+        .btn {
+            display: inline-block;
+            margin: 15px;
+            padding: 20px 40px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 20px;
+            width: 200px;
+        }
+        .btn:hover { opacity: 0.8; }
+        .btn.blue { background: #2196F3; }
+        .btn.orange { background: #FF9800; }
+        .btn.red { background: #f44336; }
+        .btn.purple { background: #9C27B0; }
+    </style>
+</head>
+<body>
+    <h1>🛒 E-Commerce Management</h1>
+    <div class="container">
+        <a href="/customers" class="btn">
+            👥 Customers
+        </a>
+        <a href="/products" class="btn blue">
+            📦 Products
+        </a>
+        <a href="/orders" class="btn orange">
+            🧾 Orders
+        </a>
+        <a href="/payments" class="btn purple">
+            💳 Payments
+        </a>
+        <a href="/revenue" class="btn red">
+            💰 Revenue
+        </a>
+    </div>
+</body>
+</html>

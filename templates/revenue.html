@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Revenue</title>
+    <style>
+        body { font-family: Arial; background: #f0f0f0; }
+        h1 { background: #333; color: white; padding: 20px; }
+        .total {
+            width: 50%;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 30px;
+            color: green;
+            font-weight: bold;
+        }
+        table {
+            width: 50%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: white;
+        }
+        th { background: #f44336; color: white; padding: 10px; }
+        td { padding: 10px; border: 1px solid #ddd; text-align: center; }
+        .back {
+            display: inline-block;
+            margin: 20px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>💰 Revenue</h1>
+    <a href="/" class="back">← Back</a>
+    <div class="total">
+        Total Revenue: ₹{{ total }}
+    </div>
+    <table>
+        <tr>
+            <th>Payment Method</th>
+            <th>Total Amount</th>
+        </tr>
+        {% for b in by_method %}
+        <tr>
+            <td>{{ b[0] }}</td>
+            <td>₹{{ b[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
